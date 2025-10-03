@@ -1,0 +1,186 @@
+/* PASTE THIS ENTIRE BLOCK INTO YOUR STYLES.CSS FILE */
+
+/* --- General Body Styles --- */
+body {
+  font-family: sans-serif;
+  text-align: center; /* Centers text for elements that inherit it */
+}
+
+/* --- Image Styles --- */
+.hero-image {
+  max-width: 100%; /* Ensures the image never overflows its container */
+  height: auto; /* Maintains the image's aspect ratio */
+  border-radius: 10px; /* Gives the image nice rounded corners */
+  margin-top: 20px; /* Adds some space above the image */
+}
+
+/* --- Dark Mode Toggle Style --- */
+.dark-mode {
+  background-color: #282c34;
+  color: #ffffff;
+}
+
+/* --- Buttons and Links --- */
+#action-button {
+  padding: 10px 20px;
+  border: 2px solid blue;
+  cursor: pointer;
+}
+
+#info-link {
+  display: inline-block;
+  background-color: #007BFF;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 2px solid #0056b3;
+  cursor: pointer;
+}
+
+.action-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* --- Flexbox Container for Links --- */
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: lightgray;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+.flex-item {
+  background-color: dodgerblue;
+  margin: 5px;
+}
+
+.flex-item a {
+  display: block;
+  padding: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* --- Form Styles --- */
+.contact-form {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: left; /* Aligns text inside the form to the left */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+/* --- Media Query for Responsive Design --- */
+@media (max-width: 600px) {
+  .flex-container {
+    flex-direction: column;
+    height: auto; /* Allow height to adjust for stacked items */
+  }
+}
+
+/* --- Header and Footer Styles --- */
+
+.page-header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.page-footer {
+  background-color: #343a40;
+  color: white;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* --- API Container Styles --- */
+.api-container {
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  max-width: 500px;
+  background-color: #f8f9fa;
+}
+
+#fetch-button {
+  padding: 10px 20px;
+  border: 2px solid green;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#todo-display {
+  text-align: left;
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* --- Weather App Styles --- */
+
+.weather-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f0f8ff; /* A light sky blue */
+  text-align: center;
+}
+
+.weather-input {
+  display: flex; /* Use Flexbox to align the input and button */
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#city-input {
+  flex-grow: 1; /* Allows the input to take up most of the space */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+#weather-button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #007BFF;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+#weather-display {
+  text-align: left;
+  margin-top: 20px;
+}

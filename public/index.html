@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+    
+<head>
+  <meta charset="UTF-8">
+  <title>My Web Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ <header class="page-header">
+    <h1 id="main-heading">Welcome to My Page</h1>
+    <p>This is my first web project!</p>
+    <img src="https://picsum.photos/id/1062/800/400" alt="A beautiful mountain landscape with a road" class="hero-image">
+    <div class="action-buttons">
+      <button id="action-button">Click Me!</button>
+      <a id="info-link" href="#">Learn More</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="flex-container">
+      <div class="flex-item">
+        <a href="https://www.google.com">Google</a>
+      </div>
+      <div class="flex-item">
+        <a href="https://www.bing.com">Bing</a>
+      </div>
+      <div class="flex-item">
+        <a href="https://www.duckduckgo.com">DuckDuckGo</a>
+      </div>
+    </div>
+
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="user_name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="user_email">
+      </div>
+      <div class="form-group">
+        <label for="message">Message:</label>
+        <textarea id="message" name="user_message"></textarea>
+      </div>
+      <div class="form-group">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+      <div class="api-container">
+        <h2>Random To-Do Item</h2>
+        <button id="fetch-button">Get New To-Do</button>
+        <div id="todo-display">
+          <p>Click the button to fetch a to-do item!</p>
+       </div>
+      <div class="weather-container">
+        <h2>Simple Weather App</h2>
+        <div class="weather-input">
+          <input type="text" id="city-input" placeholder="Enter city name...">
+          <button id="weather-button">Get Weather</button>
+       </div>
+       <div id="weather-display">
+         </div>
+     </div>
+  </main>
+
+  <footer class="page-footer">
+    <p>&copy; 2025 My First Web Page. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script> 
+</body>
+</html>
